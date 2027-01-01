@@ -1,0 +1,853 @@
+/*
+ * Dfence admin stylesheet.
+ * Tokens mirror .commandcode/design/design-system.md §2-§3 (v3 Emerald,
+ * shadcn-aligned OKLCH). Fonts are self-hosted OFL woff2 (latin subsets,
+ * ~195KB total, see assets/fonts/OFL.txt) — no CDN requests from admin
+ * screens, ever. Scoped under .sp-admin so nothing leaks into wp-admin
+ * chrome.
+ */
+
+@font-face {
+	font-family: "Fraunces";
+	src: url("../fonts/Fraunces-600-latin.woff2") format("woff2");
+	font-weight: 600;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Fraunces";
+	src: url("../fonts/Fraunces-700-latin.woff2") format("woff2");
+	font-weight: 700;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "IBM Plex Sans";
+	src: url("../fonts/IBMPlexSans-400-latin.woff2") format("woff2");
+	font-weight: 400;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "IBM Plex Sans";
+	src: url("../fonts/IBMPlexSans-600-latin.woff2") format("woff2");
+	font-weight: 600;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "IBM Plex Mono";
+	src: url("../fonts/IBMPlexMono-400-latin.woff2") format("woff2");
+	font-weight: 400;
+	font-display: swap;
+}
+
+.sp-admin {
+	/* shadcn emerald theme, role-mapped onto --sp-* names. */
+	--background: oklch(1 0 0);
+	--foreground: oklch(0.148 0.004 228.8);
+	--card: oklch(1 0 0);
+	--card-foreground: oklch(0.148 0.004 228.8);
+	--popover: oklch(1 0 0);
+	--popover-foreground: oklch(0.148 0.004 228.8);
+	--primary: oklch(0.508 0.118 165.612);
+	--primary-foreground: oklch(0.979 0.021 166.113);
+	--secondary: oklch(0.967 0.001 286.375);
+	--secondary-foreground: oklch(0.21 0.006 285.885);
+	--muted: oklch(0.963 0.002 197.1);
+	--muted-foreground: oklch(0.56 0.021 213.5);
+	--accent: oklch(0.963 0.002 197.1);
+	--accent-foreground: oklch(0.218 0.008 223.9);
+	--destructive: oklch(0.577 0.245 27.325);
+	--border: oklch(0.925 0.005 214.3);
+	--input: oklch(0.925 0.005 214.3);
+	--ring: oklch(0.723 0.014 214.4);
+	--chart-1: oklch(0.872 0.007 219.6);
+	--chart-2: oklch(0.56 0.021 213.5);
+	--chart-3: oklch(0.45 0.017 213.2);
+	--chart-4: oklch(0.378 0.015 216);
+	--chart-5: oklch(0.275 0.011 216.9);
+	--radius: 0.625rem;
+	--sidebar: oklch(0.987 0.002 197.1);
+	--sidebar-foreground: oklch(0.148 0.004 228.8);
+	--sidebar-primary: oklch(0.596 0.145 163.225);
+	--sidebar-primary-foreground: oklch(0.979 0.021 166.113);
+	--sidebar-accent: oklch(0.963 0.002 197.1);
+	--sidebar-accent-foreground: oklch(0.218 0.008 223.9);
+	--sidebar-border: oklch(0.925 0.005 214.3);
+	--sidebar-ring: oklch(0.723 0.014 214.4);
+
+	/* Legacy --sp-* aliases (components reference these). */
+	--sp-ink: oklch(0.148 0.004 228.8);
+	--sp-ink-2: oklch(0.218 0.008 223.9);
+	--sp-paper: var(--card);
+	--sp-paper-2: var(--muted);
+	--sp-line: var(--border);
+	--sp-line-strong: oklch(0.87 0.006 214.3);
+	--sp-text: var(--foreground);
+	--sp-text-muted: var(--muted-foreground);
+	--sp-signal: var(--primary);
+	--sp-signal-bright: var(--sidebar-primary);
+	--sp-signal-ink: var(--primary-foreground);
+	--sp-focus: var(--ring);
+	--sp-allow: oklch(0.596 0.145 163.225);
+	--sp-monitor: oklch(0.56 0.021 213.5);
+	--sp-challenge: oklch(0.666 0.14 74.6);
+	--sp-rate: oklch(0.646 0.222 41.116);
+	--sp-block: var(--destructive);
+	--sp-error: var(--destructive);
+	--sp-font-display: "Fraunces", Georgia, "Times New Roman", serif;
+	--sp-font-ui: "IBM Plex Sans", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+	--sp-font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+	--sp-radius-sm: calc(var(--radius) - 4px);
+	--sp-radius-md: var(--radius);
+	--sp-radius-lg: calc(var(--radius) + 2px);
+
+	color: var(--foreground);
+	font-family: var(--sp-font-ui);
+}
+
+.sp-admin h1 {
+	font-family: var(--sp-font-display);
+	font-size: 28px;
+	font-weight: 600;
+	line-height: 1.15;
+	letter-spacing: -0.015em;
+	margin: 0;
+}
+
+.sp-admin h2 {
+	font-family: var(--sp-font-display);
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 1.2;
+	margin-top: 28px;
+}
+
+.sp-admin h3 {
+	font-family: var(--sp-font-ui);
+	font-size: 15px;
+	font-weight: 600;
+	line-height: 1.3;
+	margin: 20px 0 8px;
+}
+
+.sp-admin .sp-example {
+	background: var(--muted);
+	border: 1px solid var(--border);
+	border-radius: var(--sp-radius-sm);
+	padding: 12px 14px;
+	font-family: var(--sp-font-mono);
+	font-size: 12.5px;
+	overflow-x: auto;
+}
+
+.sp-admin code {
+	font-family: var(--sp-font-mono);
+	font-size: 12.5px;
+	background: var(--muted);
+	padding: 1px 5px;
+	border-radius: var(--sp-radius-sm);
+}
+
+.sp-admin textarea.code {
+	font-family: var(--sp-font-mono);
+	font-size: 13px;
+	background: var(--background);
+	border: 1px solid var(--input);
+	border-radius: var(--sp-radius-sm);
+	min-height: 36px;
+}
+
+.sp-admin textarea.code:focus,
+.sp-admin input:focus,
+.sp-admin select:focus {
+	border-color: var(--ring);
+	box-shadow: 0 0 0 3px color-mix(in oklch, var(--ring) 35%, transparent);
+	outline: none;
+}
+
+.sp-admin button:focus-visible {
+	outline: 2px solid var(--ring);
+	outline-offset: 2px;
+}
+
+.sp-admin .button-primary {
+	background: var(--primary);
+	border-color: var(--primary);
+	color: var(--primary-foreground);
+	min-height: 36px;
+}
+
+.sp-admin .button-primary:hover,
+.sp-admin .button-primary:focus {
+	background: color-mix(in oklch, var(--primary) 90%, black);
+	border-color: color-mix(in oklch, var(--primary) 90%, black);
+	color: var(--primary-foreground);
+}
+
+.sp-admin .button:hover {
+	background: var(--accent);
+	color: var(--accent-foreground);
+}
+
+.sp-admin input[type="text"],
+.sp-admin input[type="number"],
+.sp-admin input[type="email"],
+.sp-admin input[type="search"],
+.sp-admin select,
+.sp-admin textarea {
+	min-height: 36px;
+	border: 1px solid var(--input);
+	border-radius: var(--sp-radius-sm);
+	background: var(--background);
+	color: var(--foreground);
+}
+
+.sp-rules-table {
+	font-variant-numeric: tabular-nums;
+}
+
+.sp-builder {
+	background: var(--card);
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+	padding: 16px;
+	box-shadow: 0 1px 3px rgb(0 0 0 / 0.06), 0 10px 28px rgb(0 0 0 / 0.08);
+}
+
+/* shadcn Card system (preset b7Br7G7Ci, maia): rounded-xl border bg-card
+ * py-6 shadow-sm; header px-6, title semibold, description muted,
+ * content px-6, footer px-6. Implemented as plain CSS classes so the
+ * server-rendered screens compose identically to the React components. */
+.sp-card {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	border-radius: 12px;
+	border: 1px solid var(--border);
+	background: var(--card);
+	color: var(--card-foreground);
+	padding-top: 24px;
+	padding-bottom: 24px;
+	box-shadow: 0 1px 2px rgb(0 0 0 / 0.05);
+	margin-bottom: 24px;
+}
+.sp-card-header {
+	display: grid;
+	grid-template-rows: auto auto;
+	align-items: start;
+	gap: 8px;
+	padding-left: 24px;
+	padding-right: 24px;
+}
+.sp-card-title {
+	font-family: var(--sp-font-display);
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 1.2;
+	letter-spacing: -0.01em;
+	margin: 0;
+	color: var(--foreground);
+}
+.sp-admin .sp-card-header h2.sp-card-title { margin-top: 0; }
+.sp-card-description {
+	color: var(--muted-foreground);
+	font-size: 13.5px;
+	line-height: 1.5;
+	margin: 0;
+	max-width: 640px;
+}
+.sp-card-content {
+	padding-left: 24px;
+	padding-right: 24px;
+}
+.sp-card-content > :first-child { margin-top: 0; }
+.sp-card-content > :last-child { margin-bottom: 0; }
+.sp-card-footer {
+	display: flex;
+	align-items: center;
+	padding-left: 24px;
+	padding-right: 24px;
+}
+
+/* shadcn Button/Input/Badge specs (36px, ring focus) applied to native
+ * controls so forms keep working without JS. */
+.sp-admin .button,
+.sp-admin button[type="submit"],
+.sp-admin input[type="submit"] {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-height: 36px;
+	padding: 8px 16px;
+	border-radius: 6px;
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 1;
+	white-space: nowrap;
+	transition: background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+.sp-admin .button:hover {
+	background: var(--accent);
+	color: var(--accent-foreground);
+}
+.sp-admin .button:disabled,
+.sp-admin button:disabled {
+	opacity: 0.5;
+	pointer-events: none;
+}
+
+.sp-admin .sp-badge-shadcn {
+	display: inline-flex;
+	width: fit-content;
+	align-items: center;
+	justify-content: center;
+	gap: 4px;
+	overflow: hidden;
+	border-radius: 999px;
+	border: 1px solid var(--border);
+	padding: 2px 8px;
+	font-size: 12px;
+	font-weight: 500;
+	white-space: nowrap;
+	color: var(--foreground);
+	background: var(--background);
+}
+.sp-admin .sp-badge-shadcn-primary {
+	border-color: transparent;
+	background: var(--primary);
+	color: var(--primary-foreground);
+}
+.sp-admin .sp-badge-shadcn-destructive {
+	border-color: transparent;
+	background: var(--destructive);
+	color: #fff;
+}
+
+.sp-builder .sp-cond-row {
+	display: grid;
+	grid-template-columns: 240px 180px 1fr 1.4fr;
+	gap: 10px 14px;
+	align-items: end;
+	padding: 14px 0;
+	border-top: 1px dashed var(--border);
+}
+.sp-builder .sp-cond-row:first-of-type { border-top: 0; padding-top: 4px; }
+.sp-builder .sp-cond-row .sp-field { margin-bottom: 0; }
+.sp-builder .sp-cond-row select,
+.sp-builder .sp-cond-row input[type="text"] { width: 100%; max-width: none; }
+
+@media (max-width: 900px) {
+	.sp-builder .sp-cond-row { grid-template-columns: 1fr 1fr; }
+}
+
+/* Cards that must not stretch to row height (e.g. Simulate beside Builder). */
+.sp-admin .sp-grid > .sp-self-start { align-self: start; }
+
+/* Builder header: fixed 4-track field grid (never wraps mid-row). */
+.sp-admin .sp-builder-head {
+	display: grid;
+	grid-template-columns: 1.6fr 0.7fr 1.2fr 1fr;
+	gap: 10px 14px;
+	align-items: end;
+	margin-bottom: 6px;
+}
+.sp-admin .sp-builder-head .sp-field { margin-bottom: 0; }
+.sp-admin .sp-builder-head input,
+.sp-admin .sp-builder-head select { width: 100%; max-width: none; }
+@media (max-width: 900px) {
+	.sp-admin .sp-builder-head { grid-template-columns: 1fr 1fr; }
+}
+
+/* Hairline sub-section separator inside cards. */
+.sp-admin .sp-subsection {
+	border-top: 1px solid var(--border);
+	margin-top: 32px;
+	padding-top: 24px;
+}
+
+/* Template button row: air above/below and between buttons. */
+.sp-admin .sp-template-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 14px;
+	margin-bottom: 6px;
+}
+
+.sp-builder select,
+.sp-builder input[type="text"],
+.sp-builder input[type="number"] {
+	min-height: 36px;
+	border: 1px solid var(--input);
+	border-radius: var(--sp-radius-sm);
+	background: var(--background);
+	color: var(--foreground);
+}
+
+.sp-rules-table thead th {
+	background: var(--muted);
+	border-bottom: 1px solid var(--border);
+}
+
+/* M9 shell: posture bar + filters + trace (UI-UX §1/§3). */
+.sp-posture {
+	position: sticky;
+	top: 32px;
+	z-index: 100;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px 16px;
+	align-items: center;
+	background: var(--foreground);
+	color: var(--background);
+	border-radius: var(--radius);
+	padding: 10px 16px;
+	margin: 12px 0 16px;
+	box-shadow: 0 1px 3px rgb(0 0 0 / 0.12), 0 10px 28px rgb(0 0 0 / 0.12);
+}
+
+.sp-posture-mark {
+	font-family: var(--sp-font-display);
+	font-weight: 700;
+	font-size: 17px;
+	color: var(--background);
+}
+
+.sp-posture-mark b {
+	color: var(--sidebar-primary);
+}
+
+.sp-posture-mode {
+	display: inline-flex;
+	gap: 8px;
+	align-items: center;
+	border: 1px solid oklch(1 0 0 / 20%);
+	border-radius: var(--sp-radius-sm);
+	padding: 5px 10px;
+	background: var(--sp-ink-2);
+}
+
+.sp-posture .sp-dot {
+	width: 9px;
+	height: 9px;
+	border-radius: 50%;
+	background: var(--sidebar-primary);
+	box-shadow: 0 0 0 3px oklch(0.596 0.145 163.225 / 0.3);
+}
+
+.sp-posture-meta {
+	color: oklch(0.87 0.01 220);
+	font-size: 13px;
+	font-variant-numeric: tabular-nums;
+}
+
+.sp-posture-spacer {
+	flex: 1;
+}
+
+.sp-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 14px;
+	align-items: center;
+	margin-bottom: 14px;
+}
+
+.sp-events-table {
+	font-variant-numeric: tabular-nums;
+}
+
+.sp-tblwrap {
+	overflow-x: auto;
+}
+
+.sp-trace {
+	display: grid;
+	grid-template-columns: 170px 1fr;
+	gap: 7px 14px;
+	max-width: 760px;
+}
+
+.sp-trace dt {
+	color: var(--muted-foreground);
+	font-weight: 600;
+}
+
+.sp-trace dd {
+	margin: 0;
+	font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-color-scheme: dark) {
+	.sp-posture .sp-dot {
+		box-shadow: 0 0 0 3px oklch(0.696 0.17 162.48 / 0.3);
+	}
+}
+
+@media (prefers-color-scheme: dark) {
+	.sp-admin {
+		--background: oklch(0.148 0.004 228.8);
+		--foreground: oklch(0.987 0.002 197.1);
+		--card: oklch(0.218 0.008 223.9);
+		--card-foreground: oklch(0.987 0.002 197.1);
+		--popover: oklch(0.218 0.008 223.9);
+		--popover-foreground: oklch(0.987 0.002 197.1);
+		--primary: oklch(0.432 0.095 166.913);
+		--primary-foreground: oklch(0.979 0.021 166.113);
+		--secondary: oklch(0.274 0.006 286.033);
+		--secondary-foreground: oklch(0.985 0 0);
+		--muted: oklch(0.275 0.011 216.9);
+		--muted-foreground: oklch(0.723 0.014 214.4);
+		--accent: oklch(0.275 0.011 216.9);
+		--accent-foreground: oklch(0.987 0.002 197.1);
+		--destructive: oklch(0.704 0.191 22.216);
+		--border: oklch(1 0 0 / 10%);
+		--input: oklch(1 0 0 / 15%);
+		--ring: oklch(0.56 0.021 213.5);
+		--chart-1: oklch(0.872 0.007 219.6);
+		--chart-2: oklch(0.56 0.021 213.5);
+		--chart-3: oklch(0.45 0.017 213.2);
+		--chart-4: oklch(0.378 0.015 216);
+		--chart-5: oklch(0.275 0.011 216.9);
+		--sidebar: oklch(0.218 0.008 223.9);
+		--sidebar-foreground: oklch(0.987 0.002 197.1);
+		--sidebar-primary: oklch(0.696 0.17 162.48);
+		--sidebar-primary-foreground: oklch(0.262 0.051 172.552);
+		--sidebar-accent: oklch(0.275 0.011 216.9);
+		--sidebar-accent-foreground: oklch(0.987 0.002 197.1);
+		--sidebar-border: oklch(1 0 0 / 10%);
+		--sidebar-ring: oklch(0.56 0.021 213.5);
+	}
+}
+
+/* Posture mode dot by mode (safe/monitor/enforcing) + edition chip */
+.sp-admin .sp-dot-safe {
+	background: oklch(0.696 0.17 162.48);
+	box-shadow: 0 0 0 3px oklch(0.696 0.17 162.48 / 0.3);
+}
+.sp-admin .sp-dot-enforce {
+	background: var(--destructive);
+	box-shadow: 0 0 0 3px oklch(0.577 0.245 27.325 / 0.3);
+}
+.sp-admin .sp-posture-edition {
+	border: 1px solid var(--sidebar-primary);
+	color: var(--sidebar-primary);
+	border-radius: var(--sp-radius-sm);
+	padding: 3px 8px;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+}
+
+/* KPI cards (dashboard) */
+.sp-admin .sp-kpis {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 10px;
+	margin: 14px 0 18px;
+}
+.sp-admin .sp-kpi {
+	background: var(--card);
+	border: 1px solid var(--border);
+	border-left: 4px solid var(--border);
+	border-radius: var(--radius);
+	padding: 12px 14px;
+	box-shadow: 0 1px 2px rgb(0 0 0 / 0.04);
+}
+.sp-admin .sp-kpi-value {
+	font-family: var(--sp-font-display);
+	font-size: 26px;
+	font-weight: 700;
+	line-height: 1.1;
+	font-variant-numeric: tabular-nums;
+}
+.sp-admin .sp-kpi-label {
+	color: var(--muted-foreground);
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+.sp-admin .sp-kpi-delta {
+	font-size: 12px;
+	margin-top: 4px;
+	color: var(--muted-foreground);
+}
+.sp-admin .sp-kpi-delta-up { color: var(--destructive); }
+.sp-admin .sp-kpi-delta-down { color: var(--sp-allow); }
+.sp-admin .sp-kpi-block { border-left-color: var(--destructive); }
+.sp-admin .sp-kpi-challenge { border-left-color: var(--sp-challenge); }
+.sp-admin .sp-kpi-rate { border-left-color: var(--sp-rate); }
+.sp-admin .sp-kpi-allow { border-left-color: var(--sp-allow); }
+
+/* Chart + pagination + action badges */
+.sp-admin .sp-chart-wrap {
+	background: var(--card);
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+	padding: 14px;
+	margin: 12px 0 18px;
+	box-shadow: 0 1px 2px rgb(0 0 0 / 0.04);
+}
+.sp-admin .sp-chart-wrap canvas { max-height: 320px; }
+.sp-admin .sp-pager {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin: 12px 0;
+}
+.sp-admin .sp-pager .current { font-weight: 700; }
+.sp-admin .sp-action-badge {
+	display: inline-block;
+	padding: 1px 8px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	border: 1px solid currentColor;
+}
+.sp-admin .sp-action-allow { color: var(--sp-allow); }
+.sp-admin .sp-action-monitor { color: var(--muted-foreground); }
+.sp-admin .sp-action-challenge { color: var(--sp-challenge); }
+.sp-admin .sp-action-rate_limit { color: var(--sp-rate); }
+.sp-admin .sp-action-block { color: var(--sp-block); }
+.sp-admin .sp-action-temporary_restrict { color: var(--sp-block); }
+.sp-admin th.sp-sortable a { color: inherit; text-decoration: none; }
+.sp-admin th.sp-sortable a:hover { text-decoration: underline; }
+
+/* Screen-reader-only (WP core class exists via admin CSS; keep local fallback) */
+.sp-admin .sp-sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
+
+/* ===== Dashboard layout system (0.8.0): contained shell + 12-col grid =====
+ * Anatomy (owner reference): contained canvas, KPI row, wide main card
+ * (~2/3) beside a narrow side column (~1/3), then list/table cards.
+ * WordPress chrome stays outside; nothing stretches edge-to-edge. */
+
+.sp-admin .sp-shell {
+	max-width: 1240px;
+	margin: 0 auto;
+	padding: 24px 20px 48px;
+}
+
+.sp-admin .sp-grid {
+	display: grid;
+	grid-template-columns: repeat(12, 1fr);
+	gap: 20px;
+	align-items: stretch;
+}
+.sp-admin .sp-grid > * { min-width: 0; }
+.sp-admin .sp-col-12 { grid-column: span 12; }
+.sp-admin .sp-col-8 { grid-column: span 8; }
+.sp-admin .sp-col-6 { grid-column: span 6; }
+.sp-admin .sp-col-4 { grid-column: span 4; }
+.sp-admin .sp-col-3 { grid-column: span 3; }
+.sp-admin .sp-grid > .sp-card { margin-bottom: 0; box-sizing: border-box; }
+
+/* Equal-height dashboard row: chart fills its card, side column
+ * distributes its cards to match (no void under the chart). */
+.sp-admin .sp-side-stack {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	height: 100%;
+}
+.sp-admin .sp-side-stack > .sp-card { flex: 1 1 auto; }
+.sp-admin .sp-fill { display: flex; flex-direction: column; height: 100%; }
+.sp-admin .sp-fill .sp-card-content { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
+.sp-admin .sp-chart-fill { flex: 1 1 auto; min-height: 180px; position: relative; }
+.sp-admin .sp-chart-fill canvas { position: absolute; inset: 0; }
+.sp-admin .sp-agg-scroll {
+	max-height: 260px;
+	overflow-y: auto;
+	margin-top: 14px;
+}
+.sp-admin .sp-agg-scroll thead th {
+	position: sticky;
+	top: 0;
+	background: var(--card);
+	z-index: 1;
+}
+
+/* KPI strip: fixed 4-up grid (no orphaned last card). */
+.sp-admin .sp-kpi-grid {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 20px;
+}
+@media (max-width: 1100px) {
+	.sp-admin .sp-kpi-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 700px) {
+	.sp-admin .sp-kpi-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 1100px) {
+	.sp-admin .sp-col-8,
+	.sp-admin .sp-col-4 { grid-column: span 12; }
+	.sp-admin .sp-col-3 { grid-column: span 6; }
+	.sp-admin .sp-col-6 { grid-column: span 12; }
+}
+@media (max-width: 700px) {
+	.sp-admin .sp-col-3 { grid-column: span 12; }
+	.sp-admin .sp-shell { padding: 16px 12px 40px; }
+}
+
+/* Page head: title left, meta/actions right. */
+.sp-admin .sp-page-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 8px 16px;
+	margin-bottom: 18px;
+}
+.sp-admin .sp-page-head h1 { margin: 0; }
+.sp-admin .sp-page-sub { color: var(--muted-foreground); font-size: 13px; margin: 4px 0 0; max-width: 640px; }
+.sp-admin .sp-page-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+
+/* Toolbar row inside cards (filters / table headers). */
+.sp-admin .sp-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px 14px;
+	align-items: flex-end;
+	margin-bottom: 14px;
+}
+.sp-admin .sp-toolbar .sp-field { margin: 0; }
+
+/* Fields: label above control, capped widths (locked decision). */
+.sp-admin .sp-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin-bottom: 14px;
+	max-width: 100%;
+}
+.sp-admin .sp-field > label {
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--foreground);
+}
+.sp-admin .sp-field .sp-hint {
+	font-size: 12px;
+	color: var(--muted-foreground);
+}
+.sp-admin .sp-field input[type="text"],
+.sp-admin .sp-field input[type="email"],
+.sp-admin .sp-field input[type="url"],
+.sp-admin .sp-field select { max-width: 360px; width: 100%; }
+.sp-admin .sp-field input[type="number"] { max-width: 160px; width: 100%; }
+.sp-admin .sp-field textarea { max-width: 560px; width: 100%; }
+.sp-admin .sp-field .sp-field-short { max-width: 220px; }
+
+/* Global caps so legacy inline rows cannot stretch edge-to-edge. */
+.sp-admin input[type="number"] { max-width: 160px; }
+.sp-admin textarea { max-width: 640px; }
+.sp-admin input[type="text"]:not(.sp-wide),
+.sp-admin input[type="email"]:not(.sp-wide),
+.sp-admin input[type="url"]:not(.sp-wide) { max-width: 480px; }
+.sp-admin textarea.sp-wide,
+.sp-admin input.sp-wide { max-width: none; }
+
+/* Checkbox rows: box + label + hint under label. */
+.sp-admin .sp-check {
+	display: flex;
+	gap: 10px;
+	align-items: flex-start;
+	margin-bottom: 12px;
+	max-width: 640px;
+}
+.sp-admin .sp-check input[type="checkbox"] { margin-top: 2px; flex: none; }
+.sp-admin .sp-check .sp-check-text { display: flex; flex-direction: column; gap: 2px; }
+.sp-admin .sp-check .sp-check-hint { color: var(--muted-foreground); font-size: 12px; }
+
+/* Ranked / stat rows (dashboard side cards): label left, value right. */
+.sp-admin .sp-rows {
+	display: flex;
+	flex-direction: column;
+}
+.sp-admin .sp-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 8px 0;
+	border-bottom: 1px solid var(--border);
+	font-size: 13px;
+}
+.sp-admin .sp-row:last-child { border-bottom: 0; }
+.sp-admin .sp-row .sp-row-label { color: var(--foreground); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; min-width: 0; text-align: left; }
+.sp-admin .sp-row .sp-row-value { font-weight: 600; font-variant-numeric: tabular-nums; flex: none; }
+.sp-admin .sp-row .sp-rank {
+	color: var(--muted-foreground);
+	font-variant-numeric: tabular-nums;
+	width: 22px;
+	flex: none;
+}
+
+/* Diagnostics / trace: two-column label-value grid with hairlines. */
+.sp-admin .sp-diag-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0 32px;
+	margin: 0;
+}
+.sp-admin .sp-diag-grid .sp-diag-item {
+	display: flex;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 8px 0;
+	border-bottom: 1px solid var(--border);
+	font-size: 13px;
+}
+.sp-admin .sp-diag-grid dt { color: var(--muted-foreground); font-weight: 600; }
+.sp-admin .sp-diag-grid dd { margin: 0; font-variant-numeric: tabular-nums; text-align: right; }
+@media (max-width: 700px) {
+	.sp-admin .sp-diag-grid { grid-template-columns: 1fr; }
+}
+
+/* Prose inside cards stays readable instead of running card-wide. */
+.sp-admin .sp-card-content > p,
+.sp-admin .sp-card-description { max-width: 760px; }
+.sp-admin .sp-example { max-width: 680px; }
+.sp-admin textarea.large-text { max-width: 640px; }
+
+/* Native file control matched to the 36px button row height. */
+.sp-admin input[type="file"] {
+	min-height: 36px;
+	display: inline-flex;
+	align-items: center;
+	padding: 4px 0;
+	box-sizing: border-box;
+}
+
+/* Card footer spacing inside grid cards. */
+.sp-admin .sp-card .sp-list-reset { margin: 0; padding: 0; list-style: none; }
+
+/* Edition badges (rules table, settings) */
+.sp-badge {
+	display: inline-block;
+	padding: 1px 7px;
+	border: 1px solid var(--border);
+	border-radius: var(--sp-radius-sm);
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	color: var(--muted-foreground);
+}
+.sp-badge-pro {
+	border-color: var(--primary);
+	color: var(--primary);
+}

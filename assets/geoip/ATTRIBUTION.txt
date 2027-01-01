@@ -1,0 +1,22 @@
+GeoIP country database — attribution and licence
+==================================================
+
+country-lite.bin was built (tools/build-geoip.php) from the DB-IP
+free IP-to-country "lite" CSV:
+
+  DB-IP free IP to Country Lite database
+  Source: https://dbip.com/ (mirror used for this build:
+  https://dbip.mirror.framasoft.org/files/dbip-country-lite-2026-08.csv)
+
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+Attribution (required by CC BY 4.0): this product includes the
+DB-IP free IP to Country Lite database, © DB-IP, https://dbip.com/.
+
+Dfence converts the CSV into a compact binary range table and
+looks countries up locally on the server. No visitor data is sent to
+DB-IP or any third party. IPv6 ranges are not included in v1.
+
+Build (operator tool, not shipped):
+  php tools/build-geoip.php <dbip-country-lite.csv>

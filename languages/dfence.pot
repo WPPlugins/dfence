@@ -1,0 +1,1625 @@
+# Copyright (C) 2026 Shafat Mahmud Khan
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Dfence 0.9.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/SheildPilot\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-16T12:52:50+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: dfence\n"
+
+#. Plugin Name of the plugin
+#: dfence.php
+msgid "Dfence"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: dfence.php
+msgid "https://github.com/itsmeshafat/dfence"
+msgstr ""
+
+#. Description of the plugin
+#: dfence.php
+msgid "Adaptive WordPress security & bot protection: request inspection, Smart Rules, rate limiting, and browser challenges. Monitor-only by default — never blocks legitimate visitors by surprise."
+msgstr ""
+
+#. Author of the plugin
+#: dfence.php
+msgid "Shafat Mahmud Khan"
+msgstr ""
+
+#. Author URI of the plugin
+#: dfence.php
+msgid "https://itsmeshafat.com"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:29
+#: src/Admin/AdminMenu.php:464
+#: src/Admin/EventsPage.php:41
+#: src/Admin/IpsPage.php:36
+#: src/Admin/IpsPage.php:289
+#: src/Admin/RulesController.php:58
+#: src/Admin/RulesPage.php:31
+#: src/Admin/SettingsPage.php:53
+#: src/Admin/SettingsPage.php:298
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: src/Admin/AdminMenu.php:43
+#: src/Admin/AdminShell.php:158
+#: src/Admin/EventsPage.php:64
+#: src/Admin/IpsPage.php:51
+#: src/Admin/RulesPage.php:37
+#: src/Admin/SettingsPage.php:61
+msgid "Skip to Dfence content"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:48
+#: src/Admin/AdminShell.php:46
+#: src/Admin/AdminShell.php:47
+msgid "Dfence"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:49
+msgid "Monitor-first firewall. Decisions are logged with trace; enforcement is off until you enable it. wp-admin is never blocked."
+msgstr ""
+
+#: src/Admin/AdminMenu.php:61
+msgid "Trends (daily aggregates)"
+msgstr ""
+
+#. translators: %d: aggregates retention days.
+#: src/Admin/AdminMenu.php:64
+#, php-format
+msgid "Last %d days kept as daily aggregates (raw events purge sooner)."
+msgstr ""
+
+#: src/Admin/AdminMenu.php:83
+msgid "Latest events"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:86
+#: src/Admin/EventsPage.php:197
+#: src/Admin/IpsPage.php:80
+#: src/Admin/RulesPage.php:242
+msgid "Per page"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:95
+msgid "No events yet. Browse the site, then reload this page."
+msgstr ""
+
+#. translators: 1: first row, 2: last row, 3: total matching events.
+#: src/Admin/AdminMenu.php:102
+#: src/Admin/EventsPage.php:253
+#, php-format
+msgid "Showing %1$s–%2$s of %3$s events"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:152
+msgid "Latest events pages"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:154
+#: src/Admin/EventsPage.php:308
+#: src/Admin/IpsPage.php:156
+#: src/Admin/RulesPage.php:288
+msgid "Prev"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:172
+#: src/Admin/EventsPage.php:326
+#: src/Admin/IpsPage.php:174
+#: src/Admin/RulesPage.php:306
+msgid "Next"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:189
+msgid "Events by action"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:191
+msgid "No events recorded yet."
+msgstr ""
+
+#: src/Admin/AdminMenu.php:212
+msgid "Analytics (recorded events)"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:215
+msgid "Challenged"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:216
+msgid "Blocked"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:217
+msgid "Rate-limited"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:236
+msgid "No data yet."
+msgstr ""
+
+#: src/Admin/AdminMenu.php:251
+msgid "Top targeted paths"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:252
+msgid "Top reason codes"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:265
+msgid "No aggregate days yet — the first rollup runs in the hourly cleanup."
+msgstr ""
+
+#: src/Admin/AdminMenu.php:294
+msgid "Mode updated."
+msgstr ""
+
+#. translators: %s: error message from the mode change.
+#: src/Admin/AdminMenu.php:299
+#, php-format
+msgid "Could not change mode: %s"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:331
+msgid "Key metrics"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:333
+msgid "Events today"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:334
+msgid "Blocked today"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:335
+msgid "Challenged today"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:336
+msgid "Active rules"
+msgstr ""
+
+#. translators: %s: signed delta vs yesterday.
+#: src/Admin/AdminMenu.php:347
+#, php-format
+msgid "vs yesterday %s"
+msgstr ""
+
+#. translators: %s: active temporary restrictions count.
+#: src/Admin/AdminMenu.php:354
+#, php-format
+msgid "%s active restrictions"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:419
+msgid "Daily decision volumes for the last 14 days"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:429
+msgid "Mode & recovery"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:430
+msgid "Current mode:"
+msgstr ""
+
+#. translators: %s: human-readable remaining duration.
+#: src/Admin/AdminMenu.php:435
+#, php-format
+msgid "strict for %s more"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:440
+msgid "Safe mode disables enforcement instantly and keeps diagnostics. Strict mode enforces for a limited time, then expires automatically. wp-admin is never blocked in any mode."
+msgstr ""
+
+#: src/Admin/AdminMenu.php:445
+msgid "Set mode"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:448
+msgid "Safe mode (enforcement off, diagnostics on)"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:449
+msgid "Monitor only (dry-run decisions)"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:450
+msgid "Strict mode (enforce, time-limited)"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:455
+msgid "Strict duration (minutes, max 1440)"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:457
+msgid "Apply mode"
+msgstr ""
+
+#: src/Admin/AdminShell.php:55
+msgid "Dashboard"
+msgstr ""
+
+#: src/Admin/AdminShell.php:56
+#: src/Admin/EventsPage.php:54
+#: src/Admin/EventsPage.php:67
+msgid "Events"
+msgstr ""
+
+#: src/Admin/AdminShell.php:57
+#: src/Admin/RulesPage.php:41
+msgid "Smart Rules"
+msgstr ""
+
+#: src/Admin/AdminShell.php:58
+#: src/Admin/IpsPage.php:54
+msgid "IP Management"
+msgstr ""
+
+#: src/Admin/AdminShell.php:59
+#: src/Admin/SettingsPage.php:64
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/AdminShell.php:68
+msgid "Account"
+msgstr ""
+
+#: src/Admin/AdminShell.php:152
+msgid "Connect Dfence to Freemius from the Plugins screen (Activate License) or the opt-in notice to manage your plan, license and trial."
+msgstr ""
+
+#: src/Admin/EventsPage.php:30
+msgid "You do not have sufficient permissions."
+msgstr ""
+
+#: src/Admin/EventsPage.php:55
+msgid "All events"
+msgstr ""
+
+#: src/Admin/EventsPage.php:173
+#: src/Admin/EventsPage.php:461
+#: src/Admin/RulesPage.php:231
+#: src/Admin/RulesPage.php:496
+msgid "Action"
+msgstr ""
+
+#: src/Admin/EventsPage.php:174
+#: src/Admin/IpsPage.php:75
+#: src/Admin/RulesPage.php:232
+msgid "All"
+msgstr ""
+
+#: src/Admin/EventsPage.php:179
+msgid "Path contains"
+msgstr ""
+
+#: src/Admin/EventsPage.php:181
+msgid "Reason code"
+msgstr ""
+
+#: src/Admin/EventsPage.php:183
+msgid "Method"
+msgstr ""
+
+#: src/Admin/EventsPage.php:184
+#: src/Admin/RulesPage.php:238
+msgid "Any"
+msgstr ""
+
+#: src/Admin/EventsPage.php:189
+#: src/Admin/EventsPage.php:465
+msgid "Source class"
+msgstr ""
+
+#: src/Admin/EventsPage.php:191
+msgid "Risk ≥"
+msgstr ""
+
+#: src/Admin/EventsPage.php:193
+msgid "From (UTC)"
+msgstr ""
+
+#: src/Admin/EventsPage.php:195
+msgid "Until (UTC)"
+msgstr ""
+
+#: src/Admin/EventsPage.php:204
+#: src/Admin/IpsPage.php:86
+#: src/Admin/RulesPage.php:249
+msgid "Filter"
+msgstr ""
+
+#: src/Admin/EventsPage.php:205
+#: src/Admin/RulesPage.php:250
+msgid "Clear"
+msgstr ""
+
+#: src/Admin/EventsPage.php:210
+msgid "Export CSV"
+msgstr ""
+
+#: src/Admin/EventsPage.php:260
+msgid "No events match. Widen the range or clear filters."
+msgstr ""
+
+#: src/Admin/EventsPage.php:279
+msgid "Trace"
+msgstr ""
+
+#: src/Admin/EventsPage.php:306
+msgid "Events pages"
+msgstr ""
+
+#: src/Admin/EventsPage.php:390
+msgid "Blocked only"
+msgstr ""
+
+#: src/Admin/EventsPage.php:391
+msgid "Challenges"
+msgstr ""
+
+#: src/Admin/EventsPage.php:392
+msgid "Rate limited"
+msgstr ""
+
+#: src/Admin/EventsPage.php:393
+msgid "High risk (≥75)"
+msgstr ""
+
+#: src/Admin/EventsPage.php:394
+msgid "Login attacks"
+msgstr ""
+
+#: src/Admin/EventsPage.php:395
+msgid "Direct campaign"
+msgstr ""
+
+#: src/Admin/EventsPage.php:396
+msgid "XML-RPC probes"
+msgstr ""
+
+#: src/Admin/EventsPage.php:398
+msgid "Saved views:"
+msgstr ""
+
+#: src/Admin/EventsPage.php:408
+msgid "Invalid event."
+msgstr ""
+
+#: src/Admin/EventsPage.php:414
+msgid "Event not found (it may have aged out of retention)."
+msgstr ""
+
+#: src/Admin/EventsPage.php:415
+msgid "Back to events"
+msgstr ""
+
+#: src/Admin/EventsPage.php:419
+msgid "Decision trace"
+msgstr ""
+
+#: src/Admin/EventsPage.php:421
+msgid "‹ Back to events"
+msgstr ""
+
+#: src/Admin/EventsPage.php:422
+msgid "Newer"
+msgstr ""
+
+#: src/Admin/EventsPage.php:423
+msgid "Older"
+msgstr ""
+
+#: src/Admin/EventsPage.php:430
+msgid "Restrict this client for 24 hours?"
+msgstr ""
+
+#: src/Admin/EventsPage.php:436
+msgid "Restrict this client (24h)"
+msgstr ""
+
+#: src/Admin/EventsPage.php:439
+msgid "Raw IP is not stored for this event (hashed by default); you can restrict by CIDR or source class from the IP management screen instead."
+msgstr ""
+
+#: src/Admin/EventsPage.php:454
+msgid "Create rule from this event"
+msgstr ""
+
+#: src/Admin/EventsPage.php:459
+msgid "Request ID"
+msgstr ""
+
+#: src/Admin/EventsPage.php:460
+msgid "Time (UTC)"
+msgstr ""
+
+#: src/Admin/EventsPage.php:462
+#: src/Admin/IpsPage.php:196
+msgid "Reason"
+msgstr ""
+
+#: src/Admin/EventsPage.php:463
+msgid "Risk score"
+msgstr ""
+
+#: src/Admin/EventsPage.php:464
+msgid "Method + path"
+msgstr ""
+
+#: src/Admin/EventsPage.php:466
+msgid "User agent class"
+msgstr ""
+
+#: src/Admin/EventsPage.php:467
+msgid "Matched rules"
+msgstr ""
+
+#: src/Admin/EventsPage.php:468
+msgid "Processing (µs)"
+msgstr ""
+
+#: src/Admin/EventsPage.php:474
+msgid "Stored details (redacted by construction)"
+msgstr ""
+
+#: src/Admin/IpsPage.php:55
+msgid "Temporary restrictions and manual client policies. Subjects are stored hashed — raw IPs are never kept by default. CIDR entries are enforced as ranges. An allow entry skips rate limiting and automatic risk challenges only; rules, explicit restrictions, login, authorization, and critical attack checks still apply."
+msgstr ""
+
+#. translators: 1: active restrictions, 2: active allows.
+#: src/Admin/IpsPage.php:64
+#, php-format
+msgid "Active restrictions: %1$s · Active allows: %2$s"
+msgstr ""
+
+#: src/Admin/IpsPage.php:74
+msgid "Type"
+msgstr ""
+
+#: src/Admin/IpsPage.php:90
+msgid "No active restrictions match."
+msgstr ""
+
+#. translators: 1: first row, 2: last row, 3: total.
+#: src/Admin/IpsPage.php:98
+#, php-format
+msgid "Showing %1$s–%2$s of %3$s entries"
+msgstr ""
+
+#: src/Admin/IpsPage.php:107
+msgid "Revoke selected entries?"
+msgstr ""
+
+#: src/Admin/IpsPage.php:107
+msgid "Revoke selected"
+msgstr ""
+
+#: src/Admin/IpsPage.php:110
+#: src/Admin/RulesPage.php:182
+msgid "Select"
+msgstr ""
+
+#: src/Admin/IpsPage.php:131
+msgid "Permanent"
+msgstr ""
+
+#: src/Admin/IpsPage.php:133
+msgid "Revoke this entry?"
+msgstr ""
+
+#: src/Admin/IpsPage.php:137
+msgid "Revoke"
+msgstr ""
+
+#: src/Admin/IpsPage.php:143
+msgid "+24h"
+msgstr ""
+
+#: src/Admin/IpsPage.php:154
+msgid "IP entries pages"
+msgstr ""
+
+#: src/Admin/IpsPage.php:182
+msgid "Add client policy"
+msgstr ""
+
+#: src/Admin/IpsPage.php:187
+msgid "Policy"
+msgstr ""
+
+#: src/Admin/IpsPage.php:189
+msgid "Restrict (temporary block)"
+msgstr ""
+
+#: src/Admin/IpsPage.php:190
+msgid "Allow (skip nuisance controls only)"
+msgstr ""
+
+#: src/Admin/IpsPage.php:192
+msgid "IP or CIDR"
+msgstr ""
+
+#: src/Admin/IpsPage.php:194
+msgid "Duration (hours, 0 = permanent)"
+msgstr ""
+
+#: src/Admin/IpsPage.php:198
+msgid "Add policy"
+msgstr ""
+
+#: src/Admin/IpsPage.php:213
+msgid "Policy added."
+msgstr ""
+
+#: src/Admin/IpsPage.php:214
+msgid "Entry revoked."
+msgstr ""
+
+#: src/Admin/IpsPage.php:215
+msgid "Entry extended by 24 hours."
+msgstr ""
+
+#: src/Admin/IpsPage.php:216
+msgid "Selected entries revoked."
+msgstr ""
+
+#: src/Admin/IpsPage.php:223
+msgid "Invalid IP or CIDR. Check the value and try again."
+msgstr ""
+
+#: src/Admin/PostureBar.php:30
+msgid "Safe mode — enforcement off"
+msgstr ""
+
+#. translators: %s: human-readable remaining duration.
+#: src/Admin/PostureBar.php:34
+#, php-format
+msgid "Strict until %s"
+msgstr ""
+
+#: src/Admin/PostureBar.php:37
+msgid "Enforcement on"
+msgstr ""
+
+#: src/Admin/PostureBar.php:38
+msgid "Monitor only"
+msgstr ""
+
+#: src/Admin/PostureBar.php:45
+msgid "Dfence posture"
+msgstr ""
+
+#. translators: 1: storage backend name, 2: policy version.
+#: src/Admin/PostureBar.php:50
+#, php-format
+msgid "storage %1$s · policy v%2$d"
+msgstr ""
+
+#: src/Admin/PostureBar.php:60
+msgid "Disable enforcement (safe mode)"
+msgstr ""
+
+#. translators: %s: stored rule count.
+#: src/Admin/RulesPage.php:44
+#, php-format
+msgid "Rules stored: %s. New rules start disabled and in dry-run. Simulation never sends a real request."
+msgstr ""
+
+#: src/Admin/RulesPage.php:135
+msgid "Rules"
+msgstr ""
+
+#: src/Admin/RulesPage.php:138
+msgid "No rules match. Add your first rule below — it starts disabled and in dry-run so you can simulate before anything enforces."
+msgstr ""
+
+#. translators: 1: first row, 2: last row, 3: total matching rules.
+#: src/Admin/RulesPage.php:145
+#, php-format
+msgid "Showing %1$s–%2$s of %3$s rules"
+msgstr ""
+
+#: src/Admin/RulesPage.php:155
+msgid "With selected:"
+msgstr ""
+
+#: src/Admin/RulesPage.php:158
+#: src/Admin/RulesPage.php:208
+msgid "Enable"
+msgstr ""
+
+#: src/Admin/RulesPage.php:159
+#: src/Admin/RulesPage.php:208
+msgid "Disable"
+msgstr ""
+
+#: src/Admin/RulesPage.php:160
+msgid "Dry-run ON"
+msgstr ""
+
+#: src/Admin/RulesPage.php:161
+msgid "Dry-run OFF"
+msgstr ""
+
+#: src/Admin/RulesPage.php:162
+#: src/Admin/RulesPage.php:215
+#: src/Admin/SettingsPage.php:197
+msgid "Delete"
+msgstr ""
+
+#: src/Admin/RulesPage.php:167
+msgid "Apply to selected rules?"
+msgstr ""
+
+#: src/Admin/RulesPage.php:167
+msgid "Apply"
+msgstr ""
+
+#: src/Admin/RulesPage.php:183
+#: src/Admin/SettingsPage.php:228
+msgid "Name"
+msgstr ""
+
+#: src/Admin/RulesPage.php:184
+msgid "Priority"
+msgstr ""
+
+#: src/Admin/RulesPage.php:188
+msgid "Matches"
+msgstr ""
+
+#: src/Admin/RulesPage.php:189
+msgid "Last matched (UTC)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:190
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/RulesPage.php:197
+msgid "Edition-restricted condition"
+msgstr ""
+
+#: src/Admin/RulesPage.php:203
+#: src/Admin/RulesPage.php:204
+#: src/Admin/RulesPage.php:239
+msgid "Yes"
+msgstr ""
+
+#: src/Admin/RulesPage.php:203
+#: src/Admin/RulesPage.php:204
+#: src/Admin/RulesPage.php:240
+msgid "No"
+msgstr ""
+
+#: src/Admin/RulesPage.php:209
+msgid "Dry-run off"
+msgstr ""
+
+#: src/Admin/RulesPage.php:209
+msgid "Dry-run on"
+msgstr ""
+
+#: src/Admin/RulesPage.php:213
+#: src/Admin/SettingsPage.php:190
+msgid "Edit"
+msgstr ""
+
+#: src/Admin/RulesPage.php:214
+msgid "Duplicate"
+msgstr ""
+
+#: src/Admin/RulesPage.php:229
+msgid "Search name"
+msgstr ""
+
+#: src/Admin/RulesPage.php:237
+msgid "Enabled"
+msgstr ""
+
+#: src/Admin/RulesPage.php:286
+msgid "Rules pages"
+msgstr ""
+
+#: src/Admin/RulesPage.php:336
+msgid "Delete this rule permanently?"
+msgstr ""
+
+#: src/Admin/RulesPage.php:350
+msgid "Edit rule"
+msgstr ""
+
+#. translators: %s: rule name.
+#: src/Admin/RulesPage.php:353
+#, php-format
+msgid "Editing “%s”. Save updates the stored rule; match stats are kept."
+msgstr ""
+
+#: src/Admin/RulesPage.php:355
+#: src/Auth/TwoFactor.php:342
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/RulesPage.php:375
+#: src/Admin/RulesPage.php:449
+msgid "Rule JSON"
+msgstr ""
+
+#: src/Admin/RulesPage.php:377
+#: src/Admin/RulesPage.php:572
+msgid "Save changes"
+msgstr ""
+
+#: src/Admin/RulesPage.php:412
+msgid "Rule templates"
+msgstr ""
+
+#: src/Admin/RulesPage.php:413
+msgid "Start from a vetted template; it still lands disabled and in dry-run."
+msgstr ""
+
+#: src/Admin/RulesPage.php:426
+msgid "Add a rule (advanced JSON)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:427
+msgid "Paste a rule as JSON (schema v1). Fields: path, method, query.*, source.class, client.ip/cidr, header, behavior.*, detector.signal. The regex operator and a per-rule challenge profile (difficulty_bits 4–20, ttl_seconds 30–900, cookie_ttl 60–86400, max_attempts 1–10 — challenge action only) are available. Example:"
+msgstr ""
+
+#: src/Admin/RulesPage.php:451
+msgid "Save rule (disabled, dry-run)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:477
+msgid "Edit rule (visual builder)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:477
+msgid "Add a rule (visual builder)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:479
+msgid "Build a rule from fields. New rules start disabled and in dry-run — simulate before enabling. Allow never bypasses login, authorization, or critical checks."
+msgstr ""
+
+#: src/Admin/RulesPage.php:490
+msgid "Rule name"
+msgstr ""
+
+#: src/Admin/RulesPage.php:491
+msgid "e.g. Challenge direct campaign requests"
+msgstr ""
+
+#: src/Admin/RulesPage.php:493
+msgid "Priority (lower runs first)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:499
+msgid "Monitor (record only)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:500
+msgid "Challenge (browser check)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:501
+msgid "Rate limit (429)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:502
+msgid "Block (403)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:503
+msgid "Temporary restrict"
+msgstr ""
+
+#: src/Admin/RulesPage.php:504
+msgid "Allow (never bypasses critical checks)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:510
+msgid "Combine with"
+msgstr ""
+
+#: src/Admin/RulesPage.php:544
+msgid "Field"
+msgstr ""
+
+#: src/Admin/RulesPage.php:554
+msgid "Operator"
+msgstr ""
+
+#: src/Admin/RulesPage.php:559
+msgid "regex"
+msgstr ""
+
+#: src/Admin/RulesPage.php:561
+msgid "Parameter"
+msgstr ""
+
+#: src/Admin/RulesPage.php:563
+msgid "Value"
+msgstr ""
+
+#: src/Admin/RulesPage.php:569
+msgid "Enable immediately (still dry-run until you turn dry-run off)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:571
+msgid "Turn dry-run OFF (rule may enforce once enabled — simulate first)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:572
+msgid "Save rule"
+msgstr ""
+
+#: src/Admin/RulesPage.php:580
+msgid "Simulate"
+msgstr ""
+
+#: src/Admin/RulesPage.php:581
+msgid "Test enabled rules against a sample request. This evaluates a sanitized sample only — it never executes a route or sends a real request."
+msgstr ""
+
+#: src/Admin/RulesPage.php:587
+msgid "Simulation result:"
+msgstr ""
+
+#. translators: 1: action, 2: reason code.
+#: src/Admin/RulesPage.php:590
+#, php-format
+msgid "action=%1$s reason=%2$s"
+msgstr ""
+
+#: src/Admin/RulesPage.php:595
+msgid "Matched:"
+msgstr ""
+
+#: src/Admin/RulesPage.php:605
+msgid "Sample request JSON (path, method, query, source_class, client_ip)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:607
+msgid "Run simulation"
+msgstr ""
+
+#: src/Admin/RulesPage.php:612
+msgid "Import / export"
+msgstr ""
+
+#: src/Admin/RulesPage.php:613
+msgid "Imports are validated item-by-item before anything is saved, and always land disabled + dry-run."
+msgstr ""
+
+#: src/Admin/RulesPage.php:622
+msgid "Import"
+msgstr ""
+
+#: src/Admin/RulesPage.php:629
+msgid "Export all rules (JSON)"
+msgstr ""
+
+#: src/Admin/RulesPage.php:642
+msgid "Rule created (disabled, dry-run). Simulate it, then enable."
+msgstr ""
+
+#: src/Admin/RulesPage.php:643
+msgid "Rule updated."
+msgstr ""
+
+#: src/Admin/RulesPage.php:644
+msgid "Rule deleted."
+msgstr ""
+
+#: src/Admin/RulesPage.php:645
+msgid "Rule enabled."
+msgstr ""
+
+#: src/Admin/RulesPage.php:646
+msgid "Rule disabled."
+msgstr ""
+
+#: src/Admin/RulesPage.php:647
+msgid "Dry-run turned ON."
+msgstr ""
+
+#: src/Admin/RulesPage.php:648
+msgid "Dry-run turned OFF."
+msgstr ""
+
+#: src/Admin/RulesPage.php:649
+msgid "Rule duplicated (disabled, dry-run)."
+msgstr ""
+
+#: src/Admin/RulesPage.php:650
+msgid "Bulk action applied."
+msgstr ""
+
+#: src/Admin/RulesPage.php:651
+msgid "Import finished."
+msgstr ""
+
+#: src/Admin/RulesPage.php:658
+msgid "This rule uses fields or operators that are not available in this edition. It is saved, but those conditions never match here (the rule is inert, never an accidental allow)."
+msgstr ""
+
+#: src/Admin/RulesPage.php:668
+msgid "That rule is invalid. Check the JSON and try again."
+msgstr ""
+
+#: src/Admin/RulesPage.php:671
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:73
+msgid "Retention & privacy"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:73
+msgid "How long events are kept, and what is stored with them."
+msgstr ""
+
+#. translators: %d: effective days.
+#: src/Admin/SettingsPage.php:77
+#, php-format
+msgid "Events are kept for %d days. Your edition has no retention limit; very long windows grow the database — 180 days or less is recommended."
+msgstr ""
+
+#. translators: 1: effective days, 2: edition ceiling days.
+#: src/Admin/SettingsPage.php:83
+#, php-format
+msgid "Events are kept for %1$d days (your edition allows up to %2$d). Expired events are purged in batches by the hourly cleanup — never during a request."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:91
+msgid "Keep events (days)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:95
+msgid "Save retention"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:97
+msgid "Query values, cookies, auth headers, and tokens are never logged in any edition."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:105
+msgid "Store raw client IPs in events"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:106
+msgid "Off by default — client IPs are hashed unless enabled"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:107
+msgid "Save privacy"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:114
+msgid "Challenges & CAPTCHA"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:114
+msgid "How visitors prove they are browsers. Proof-of-work is always available; CAPTCHA adds provider widgets."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:115
+msgid "Optional per-rule check on the challenge page. The secret key is stored server-side only and never rendered or logged. Leave the keys empty to use proof-of-work only."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:120
+msgid "Provider"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:122
+msgid "Cloudflare Turnstile"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:122
+msgid "Google reCAPTCHA"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:122
+msgid "hCaptcha"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:126
+msgid "Site key (public)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:128
+msgid "Secret key (server-only)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:129
+msgid "leave blank to keep existing"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:130
+msgid "Save CAPTCHA"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:135
+msgid "Network & proxies"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:135
+msgid "Forwarded client headers are honored only from peers you trust."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:136
+msgid "Forwarded headers (X-Forwarded-For, X-Real-IP) are honored ONLY from these peers. One IP or CIDR per line. Leave empty unless you run a reverse proxy you control."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:141
+msgid "Trusted proxy IPs / CIDRs"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:145
+msgid "Verify claimed crawlers with DNS"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:146
+msgid "Looks up the visitor IP in DNS (PTR, then forward confirmation) so Googlebot/Bingbot claims can be checked. Turn off to send no DNS queries; claimed crawlers are then simply treated as unverified."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:147
+msgid "Save proxies"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:151
+msgid "Rate limiting"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:151
+msgid "Built-in endpoint profiles always apply. Custom profiles override them on matching paths."
+msgstr ""
+
+#. translators: %d: used count.
+#: src/Admin/SettingsPage.php:158
+#, php-format
+msgid "%d custom profiles used. Your edition has no profile limit. Built-in endpoint profiles always apply; a matching custom profile takes precedence."
+msgstr ""
+
+#. translators: 1: used count, 2: edition cap.
+#: src/Admin/SettingsPage.php:163
+#, php-format
+msgid "%1$d of %2$d custom profiles used. Built-in endpoint profiles always apply; a matching custom profile takes precedence."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:170
+msgid "No custom profiles yet."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:188
+msgid "Fail open"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:188
+msgid "Fail closed"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:191
+msgid "Delete this profile?"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:216
+msgid "Edit custom profile"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:216
+msgid "Add custom profile"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:230
+#: src/Admin/SettingsPage.php:691
+msgid "Path"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:232
+msgid "Match"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:234
+msgid "Prefix"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:234
+msgid "Contains"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:234
+msgid "Exact"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:238
+msgid "Capacity (requests)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:240
+msgid "Refill (tokens/second)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:242
+msgid "TTL (seconds)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:246
+msgid "Fail open on storage errors (recommended)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:247
+msgid "Save profile"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:247
+msgid "Add profile"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:252
+msgid "Reports & alerts"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:252
+msgid "Email summaries and instant attack alerts."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:253
+msgid "Daily report"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:254
+msgid "An email summary of the previous UTC day is sent daily. Leave blank to mail the site admin address."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:259
+msgid "Report recipient"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:261
+msgid "site admin (default)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:262
+msgid "Save report recipient"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:270
+msgid "Country blocking"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:270
+msgid "Visitor countries resolve locally from the bundled offline database."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:276
+msgid "Two-factor login, hardening and file integrity."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:277
+msgid "Two-factor login."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:278
+msgid "Security"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:284
+msgid "Diagnostics"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:284
+msgid "Runtime state for support and troubleshooting."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:504
+#: src/Auth/TwoFactor.php:137
+#: src/Auth/TwoFactor.php:652
+#: src/Auth/TwoFactor.php:668
+msgid "Two-factor login"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:505
+msgid "Free and Pro. Each user enrolls from their own profile screen with any authenticator app; recovery codes are single-use. Enrolled users are prompted for a code after their password. This policy asks administrators to enroll — it never locks out an account that has not enrolled yet, and DFENCE_DISABLE_2FA in wp-config is the break-glass escape."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:511
+msgid "Ask administrators to enroll in two-factor login"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:512
+msgid "Save two-factor policy"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:524
+msgid "Disable XML-RPC"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:525
+msgid "Blocks XML-RPC entirely, including pingback. Enable only if no app or service needs XML-RPC."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:528
+msgid "Block user enumeration"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:529
+msgid "Returns 404 for numeric ?author=N scans and 401 for the REST users list to logged-out visitors."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:532
+msgid "Disable the plugin/theme file editor"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:533
+msgid "Defines DISALLOW_FILE_EDIT so a compromised admin account cannot edit PHP from wp-admin."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:536
+msgid "Send security headers"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:537
+msgid "X-Content-Type-Options: nosniff · Referrer-Policy: strict-origin-when-cross-origin · X-Frame-Options: SAMEORIGIN."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:540
+msgid "Block PHP execution in uploads"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:541
+msgid "Apache only. The rule is shown for you to add to your server config (uploads/.htaccess); the plugin never writes to the uploads directory. Nginx needs an equivalent location rule."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:545
+msgid "Hardening"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:546
+msgid "WordPress-level hardening, independent of request inspection. Every toggle is reversible on the next save; none of them run inside a visitor request."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:558
+msgid "Save hardening"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:569
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:570
+msgid "Profile added. It applies to matching requests immediately."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:571
+msgid "Profile updated."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:572
+msgid "Profile deleted."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:573
+msgid "File-integrity scan complete."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:574
+msgid "The file-integrity scan could not complete. Check the server error log."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:583
+msgid "That setting is not available in this edition."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:589
+msgid "That profile is invalid. Check the values and try again."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:616
+msgid "Attack alerts"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:617
+msgid "When blocks or challenges cross the thresholds inside the window, Dfence emails the report recipient (at most once every 15 minutes). Messages contain counts and top paths only — never request values."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:623
+msgid "Enable instant attack alerts"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:625
+msgid "Window (minutes)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:627
+msgid "Blocks threshold"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:629
+msgid "Challenges threshold"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:632
+msgid "Save attack alerts"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:641
+msgid "Countries are resolved locally from a bundled offline database (DB-IP Lite, CC BY 4.0) — no lookups leave the server. Unknown, private and IPv6 addresses are never gated. Lists rank with explicit restrictions, above rate limiting and rules; verified browsers skip the challenge list but never the block list."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:646
+msgid "Block these countries (ISO codes, comma separated)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:648
+msgid "Challenge these countries"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:650
+msgid "Save country lists"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:659
+msgid "File-integrity scan"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:660
+msgid "Compares WordPress core and installed plugin files against the official wordpress.org checksums. Read-only, scheduled daily, and never in the front-end request path. Only differing or missing files are listed. New findings after a scan can be mailed to the report recipient (throttled to one mail per 15 minutes)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:667
+msgid "Run the scan daily"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:669
+msgid "Email me when a scan finds something new"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:670
+msgid "Save scan schedule"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:676
+msgid "Run a scan now"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:681
+msgid "No findings yet. Run a scan to populate this list."
+msgstr ""
+
+#. translators: 1: finding count, 2: last scan time.
+#: src/Admin/SettingsPage.php:686
+#, php-format
+msgid "%1$d finding(s) from the last scan (%2$s UTC)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:691
+msgid "Status"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:691
+msgid "Source"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:691
+msgid "Scanned"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:730
+msgid "Edition"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:731
+msgid "Rate-limit storage"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:732
+msgid "Policy version"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:733
+msgid "Schema version"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:734
+msgid "Trusted proxies"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:735
+msgid "Adaptive thresholds"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:737
+#: src/Admin/SettingsPage.php:740
+#: src/Admin/SettingsPage.php:743
+msgid "not available"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:738
+msgid "Escalation ladder"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:739
+msgid "enabled (429 → challenge → restrict)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:741
+msgid "Adaptive challenge difficulty"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:744
+msgid "Event write failures"
+msgstr ""
+
+#: src/Auth/TwoFactor.php:140
+msgid "Two-factor login is unavailable on this server: no encryption extension (sodium or openssl) is loaded, so the secret could not be stored safely."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:145
+msgid "Two-factor login is disabled site-wide by DFENCE_DISABLE_2FA."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:154
+msgid "Two-factor login is now active for this account."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:156
+msgid "Two-factor login was turned off for this account."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:158
+msgid "That code was not accepted. Codes change every 30 seconds — try the current one."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:161
+msgid "An authenticator app (1Password, Authy, Google Authenticator, Aegis, …) generates a six-digit code every 30 seconds. The secret is stored encrypted; recovery codes are stored only as hashes."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:164
+msgid "Status: active"
+msgstr ""
+
+#: src/Auth/TwoFactor.php:165
+msgid "Turn off two-factor login"
+msgstr ""
+
+#: src/Auth/TwoFactor.php:174
+msgid "Set up two-factor login"
+msgstr ""
+
+#: src/Auth/TwoFactor.php:184
+msgid "Step 1 — add this account to your authenticator app. Enter the secret manually (the field accepts the spaces), then confirm with a generated code."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:186
+msgid "Or paste this otpauth:// link into your app:"
+msgstr ""
+
+#: src/Auth/TwoFactor.php:190
+msgid "Recovery codes — store these somewhere safe now; they are shown only once."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:198
+msgid "Step 2 — enter the current six-digit code to activate."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:199
+msgid "Enter code to activate"
+msgstr ""
+
+#: src/Auth/TwoFactor.php:225
+msgid "You must be signed in to change two-factor settings."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:229
+msgid "You do not have sufficient permissions to change two-factor settings for this user."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:316
+#: src/Auth/TwoFactor.php:332
+msgid "Activate two-factor login"
+msgstr ""
+
+#: src/Auth/TwoFactor.php:333
+msgid "Enter the current six-digit code from your authenticator app."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:338
+#: src/Auth/TwoFactor.php:676
+msgid "Authentication code"
+msgstr ""
+
+#: src/Auth/TwoFactor.php:340
+msgid "Activate"
+msgstr ""
+
+#: src/Auth/TwoFactor.php:395
+msgid "This account requires two-factor login. Use an application password for programmatic access."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:407
+msgid "This account requires two-factor login. Sign in at wp-login.php to enter your code."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:414
+msgid "Two-factor login is temporarily unavailable. Try again in a minute."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:462
+msgid "That code was not accepted. Check your app and try again."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:644
+msgid "Too many incorrect codes. Sign in again to start over."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:669
+msgid "Enter the six-digit code from your authenticator app, or one of your recovery codes."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:678
+msgid "Continue"
+msgstr ""
+
+#: src/Auth/TwoFactor.php:680
+msgid "Codes are single-use and expire after 30 seconds."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:712
+msgid "Dfence: two-factor login is required for administrators on this site. Enroll your account to keep signing in without interruption."
+msgstr ""
+
+#: src/Auth/TwoFactor.php:713
+msgid "Set it up"
+msgstr ""
+
+#: src/Auth/TwoFactor.php:714
+msgid "Remind me later"
+msgstr ""
+
+#: src/Hardening/Hardening.php:133
+msgid "Not found."
+msgstr ""
+
+#: src/Hardening/Hardening.php:134
+msgid "Not found"
+msgstr ""
+
+#: src/Hardening/Hardening.php:151
+msgid "User listing requires authentication."
+msgstr ""
+
+#: src/Integrity/FileIntegrityScanner.php:46
+msgid "You do not have sufficient permissions to run a file-integrity scan."
+msgstr ""
+
+#: src/Rules/RuleTemplates.php:21
+msgid "Challenge direct campaign traffic"
+msgstr ""
+
+#: src/Rules/RuleTemplates.php:38
+msgid "Block wp-config probing"
+msgstr ""
+
+#: src/Rules/RuleTemplates.php:56
+msgid "Block XML-RPC requests"
+msgstr ""
+
+#: src/Rules/RuleTemplates.php:72
+msgid "Rate-limit heavy search queries"
+msgstr ""

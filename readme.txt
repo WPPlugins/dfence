@@ -87,7 +87,12 @@ Bundled third-party assets (licence files ship with the plugin):
 2. Events log with filters and a per-event decision trace.
 3. Smart Rules with simulation, priorities, and import/export.
 4. IP management with temporary restrictions and allow entries.
-5. Settings with retention, trusted proxies, and diagnostics.
+5. Settings: retention, trusted proxies, and diagnostics.
+6. Rate limiting: endpoint-specific token-bucket profiles (login, checkout, search, and more).
+7. Reports & alerts, and country blocking.
+8. Security: two-factor login policy, hardening toggles, and file-integrity scanning.
+9. Smart Rules visual builder, with simulation against a sample request.
+10. Two-factor login enrollment: authenticator app setup and single-use recovery codes.
 
 == Changelog ==
 
